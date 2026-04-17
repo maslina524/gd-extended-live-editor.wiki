@@ -1,7 +1,7 @@
 # IMPORT_GMD Action
 The IMPORT_GMD action contains the following information:
 * The type of action (IMPORT_GMD)
-* `gmd` file data ((GDShare)[https://geode-sdk.org/mods/hjfod.gdshare] levels format)
+* `gmd` file data ([GDShare](https://geode-sdk.org/mods/hjfod.gdshare) levels format)
 * Optional: The `close` key (close the connection after sending the message)
 
 #### Example
@@ -14,4 +14,4 @@ The IMPORT_GMD action contains the following information:
 ```
 This will add a new level with gmd data to your local lavels, then close the connection.
 
-(GDShare)[https://geode-sdk.org/mods/hjfod.gdshare] | (gmd format)[https://fileinfo.com/extension/gmd]
+[GDShare](https://geode-sdk.org/mods/hjfod.gdshare) | [gmd format](https://fileinfo.com/extension/gmd)
