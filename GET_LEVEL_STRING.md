@@ -26,9 +26,6 @@ Any other input will be ignored
 It is formatted as follows
 {level_start};{object_string}
 
-
-Check the following for more info
-
-- [Level string docs](https://wyliemaster.github.io/gddocs/#/resources/client/level-components/inner-level-string?id=inner-level-string)
-- [Object string docs](https://wyliemaster.github.io/gddocs/#/resources/client/level-components/level-object?id=object-string)
-- [Updated object properties](https://flowvix.github.io/gd-info-explorer/).
+- [Level string docs](https://boomlings.dev/resources/client/level-components/level-start#client-level-start-string)
+- [Object string docs](https://boomlings.dev/resources/client/level-components/level-string#object-string)
+- [Updated object properties](https://flowvix.github.io/gd-info-explorer/props).
